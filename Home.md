@@ -6,7 +6,7 @@ Welcome to the izhuomi-web wiki!
 Tools:  mysql, redis, php, apache 
 
 1. Install Web-development tools: Mysql, Apache and PHP
-   - Apache2
+   - Apache2 /n/t
          sudo apt-get install apache2
 
    - PHP5
