@@ -13,12 +13,15 @@ Tools:  mysql, redis, php, apache
    - PHP5
 
          sudo apt-get install php5
+
          sudo apt-get install libapache2-mod-php5                # link php to apache
 
    - Mysql
 
          sudo apt-get install mysql-server
+
          sudo apt-get install libapache2-mod-auth-mysql          # link mysql to apache
+
          sudo apt-get install php5-mysql                         # link mysql to php
 
    - restart Apache
@@ -26,12 +29,15 @@ Tools:  mysql, redis, php, apache
          sudo /etc/init.d/apache2 restart
 
 2. Clone izhuomi-web project
+
    - git clone https://github.com/CheungZeeCn/izhuomi-web.git
 
 3. Activate the rewrite function of Apache
 
    - a2enmod rewrite 
+
    - Change ** 【Override None】** to **【Over All】** of **/var/www** in FILE **/etc/apache2/apache2.conf**
+
    - sudo /etc/init.d/apache2 restart           # restart Apache
 
 4. Change the Apache User
@@ -41,7 +47,9 @@ Tools:  mysql, redis, php, apache
 5. Import database
 
    - source iz.sql
+
    - create database User
+
      grants 4 users:  iz_r@localhost, iz_w@localhost, iz_r@127.0.0.1, iz_w@127.0.0.1
 
 6. Load izhuomi-data
